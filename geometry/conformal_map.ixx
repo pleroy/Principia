@@ -23,15 +23,13 @@ import principia.quantities.serialization;
 namespace principia {
 namespace geometry {
 
-FORWARD_DECLARE(TEMPLATE(quantities::_concepts::convertible_to_quantity Scalar,
-                         typename FromFrame,
-                         typename ToFrame) class,
-                Homothecy,
-                FROM(homothecy),
-                INTO(conformal_map));
 FORWARD_DECLARE(TEMPLATE(typename FromFrame, typename ToFrame) class,
                 OrthogonalMap,
                 FROM(orthogonal_map),
+                INTO(conformal_map));
+FORWARD_DECLARE(TEMPLATE(typename FromFrame, typename ToFrame) class,
+                Permutation,
+                FROM(permutation),
                 INTO(conformal_map));
 
 namespace _conformal_map {
@@ -43,6 +41,7 @@ using namespace principia::base::_mappable;
 using namespace principia::base::_not_null;
 using namespace principia::geometry::_frame;
 using namespace principia::geometry::_grassmann;
+using namespace principia::geometry::_homothecy;
 using namespace principia::geometry::_linear_map;
 using namespace principia::geometry::_quaternion;
 using namespace principia::geometry::_rotation;
@@ -117,6 +116,12 @@ class ConformalMap : public LinearMap<ConformalMap<Scalar, FromFrame, ToFrame>,
   friend class _homothecy::Homothecy;
   template<typename From, typename To>
   friend class _orthogonal_map::OrthogonalMap;
+  template<typename From, typename To>
+  friend class _permutation::Permutation;
+  template<typename From, typename To>
+  friend class _rotation::Rotation;
+  template<typename From, typename To>
+  friend class _signature::Signature;
 
   template<convertible_to_quantity L, convertible_to_quantity R,
            typename From, typename Through, typename To>

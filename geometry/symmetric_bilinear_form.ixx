@@ -1,9 +1,11 @@
-export module principia.geometry.symmetric_bilinear_form;
+export module principia.geometry.linear_map:symmetric_bilinear_form;
 
 import std;
 
 import "absl/log/log.h";
 import "serialization/geometry.pb.h";
+
+import :rotation;
 
 import principia.base.algebra;
 import principia.base.concepts;
@@ -11,7 +13,6 @@ import principia.base.not_null;
 import principia.base.traits;
 import principia.geometry.frame;
 import principia.geometry.grassmann;
-import principia.geometry.linear_map;
 import principia.geometry.r3x3_matrix;
 import principia.numerics.elementary_functions;
 import principia.quantities.concepts;

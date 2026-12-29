@@ -8,8 +8,7 @@ import "serialization/geometry.pb.h";
 
 import principia.geometry.frame;
 import principia.geometry.grassmann;
-import principia.geometry.identity;
-import principia.geometry.orthogonal_map;
+import principia.geometry.linear_map;
 import principia.geometry.r3_element;
 import principia.geometry.r3x3_matrix;
 import principia.geometry.symmetric_bilinear_form;

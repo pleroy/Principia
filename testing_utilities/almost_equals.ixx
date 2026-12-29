@@ -7,11 +7,11 @@ import "gmock/gmock.h";
 
 import principia.geometry.complexification;
 import principia.geometry.grassmann;
+import principia.geometry.linear_map;
 import principia.geometry.point;
 import principia.geometry.quaternion;
 import principia.geometry.r3_element;
 import principia.geometry.r3x3_matrix;
-import principia.geometry.rotation;
 import principia.numerics.double_precision;
 import principia.numerics.fixed_arrays;
 import principia.numerics.ulp_distance;

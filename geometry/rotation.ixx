@@ -7,6 +7,7 @@ import "base/macros.hpp";  // 🧙 For FORWARD_DECLARE.
 import "serialization/geometry.pb.h";
 
 import :linear_map;
+import :symmetric_bilinear_form;
 
 import principia.base.concepts;
 import principia.base.mappable;
@@ -27,12 +28,6 @@ namespace geometry {
 FORWARD_DECLARE(TEMPLATE(typename FromFrame, typename ToFrame) class,
                 Permutation,
                 FROM(permutation),
-                INTO(rotation));
-FORWARD_DECLARE(TEMPLATE(quantities::_concepts::quantity Scalar,
-                         typename Tag,
-                         typename... Parameters) class,
-                SymmetricBilinearForm,
-                FROM(symmetric_bilinear_form),
                 INTO(rotation));
 
 namespace _rotation {
