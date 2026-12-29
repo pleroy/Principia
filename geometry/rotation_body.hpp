@@ -6,7 +6,6 @@ namespace _rotation {
 namespace internal {
 
 using namespace principia::base::_traits;
-using namespace principia::geometry::_orthogonal_map;
 using namespace principia::geometry::_r3x3_matrix;
 using namespace principia::numerics::_elementary_functions;
 
@@ -289,16 +288,14 @@ Rotation<FromFrame, ToFrame>::operator()(T const& t) const {
 template<typename FromFrame, typename ToFrame>
 template<template<typename, typename> typename LinearMap>
 LinearMap<FromFrame, ToFrame> Rotation<FromFrame, ToFrame>::Forget() const {
-  static_assert(is_same_template_v<LinearMap, OrthogonalMap>,
-                "Unable to forget rotation");
-  return OrthogonalMap<FromFrame, ToFrame>(quaternion_);
+  return LinearMap<FromFrame, ToFrame>(quaternion_);
 }
 
 template<typename FromFrame, typename ToFrame>
 template<template<typename, typename, typename> typename ConformalMap>
 ConformalMap<double, FromFrame, ToFrame>
 Rotation<FromFrame, ToFrame>::Forget() const {
-  return this->Forget<OrthogonalMap>().template Forget<ConformalMap>();
+  return ConformalMap<double, FromFrame, ToFrame>(1, quaternion_);
 }
 
 template<typename FromFrame, typename ToFrame>

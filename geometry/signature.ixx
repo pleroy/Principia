@@ -1,14 +1,16 @@
-export module principia.geometry.signature;
+export module principia.geometry.linear_map:signature;
+
+import "absl/log/check.h";
+import "base/macros.hpp";  // 🧙 For FORWARD_DECLARE.
+
+import :linear_map;
 
 import principia.base.concepts;
 import principia.base.not_null;
 import principia.base.traits;
 import principia.geometry.grassmann;
-import principia.geometry.linear_map;
-import principia.geometry.orthogonal_map;
 import principia.geometry.quaternion;
 import principia.geometry.r3_element;
-import principia.geometry.rotation;
 import principia.geometry.sign;
 import principia.quantities.concepts;
 import principia.quantities.quantities;
@@ -30,6 +32,7 @@ using namespace principia::base::_concepts;
 using namespace principia::base::_not_null;
 using namespace principia::geometry::_grassmann;
 using namespace principia::geometry::_linear_map;
+using namespace principia::geometry::_quaternion;
 using namespace principia::geometry::_sign;
 using namespace principia::quantities::_concepts;
 using namespace principia::quantities::_quantities;
@@ -103,6 +106,8 @@ class Signature : public LinearMap<Signature<FromFrame, ToFrame>,
 
  private:
   constexpr Signature(Sign x, Sign y, Sign z);
+
+  Quaternion MakeQuaternion() const;
 
   Sign x_;
   Sign y_;

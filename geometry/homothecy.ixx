@@ -1,13 +1,14 @@
-export module principia.geometry.homothecy;
+export module principia.geometry.linear_map:homothecy;
 
 import "absl/log/check.h";
+
+import :linear_map;
 
 import principia.base.algebra;
 import principia.base.concepts;
 import principia.base.mappable;
 import principia.base.not_null;
 import principia.geometry.grassmann;
-import principia.geometry.linear_map;
 import principia.geometry.quaternion;
 import principia.geometry.space;
 import principia.numerics.elementary_functions;

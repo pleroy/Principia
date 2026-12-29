@@ -1,17 +1,21 @@
-export module principia.geometry.orthogonal_map;
+export module principia.geometry.linear_map:orthogonal_map;
 
+import "absl/log/check.h";
+import "absl/log/log.h";
+import "base/macros.hpp";  // 🧙 For FORWARD_DECLARE.
 import "serialization/geometry.pb.h";
+
+import :linear_map;
+import :rotation;
+import :signature;
 
 import principia.base.concepts;
 import principia.base.mappable;
 import principia.base.not_null;
 import principia.geometry.frame;
 import principia.geometry.grassmann;
-import principia.geometry.linear_map;
 import principia.geometry.quaternion;
-import principia.geometry.rotation;
 import principia.geometry.sign;
-import principia.geometry.signature;
 import principia.quantities.concepts;
 
 namespace principia {

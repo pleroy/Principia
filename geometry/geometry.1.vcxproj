@@ -9,6 +9,7 @@
   <ItemGroup>
     <ClCompile Include="affine_map.ixx" />
     <ClCompile Include="conformal_map.ixx" />
+    <ClCompile Include="linear_map.primary.ixx" />
     <ClCompile Include="symmetric_bilinear_form.ixx" />
     <ClInclude Include="affine_map_body.hpp" />
     <ClCompile Include="barycentre_calculator.ixx" />

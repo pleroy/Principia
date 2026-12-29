@@ -1,20 +1,20 @@
-export module principia.geometry.permutation;
+export module principia.geometry.linear_map:permutation;
 
 import std;
 
 import "absl/log/check.h";
 import "serialization/geometry.pb.h";
 
+import :linear_map;
+import :rotation;
+
 import principia.base.concepts;
 import principia.base.mappable;
 import principia.base.not_null;
 import principia.base.traits;
 import principia.geometry.grassmann;
-import principia.geometry.linear_map;
-import principia.geometry.orthogonal_map;
 import principia.geometry.quaternion;
 import principia.geometry.r3_element;
-import principia.geometry.rotation;
 import principia.geometry.sign;
 import principia.numerics.elementary_functions;
 import principia.quantities.concepts;
@@ -29,6 +29,7 @@ using namespace principia::base::_mappable;
 using namespace principia::base::_not_null;
 using namespace principia::geometry::_grassmann;
 using namespace principia::geometry::_linear_map;
+using namespace principia::geometry::_quaternion;
 using namespace principia::geometry::_r3_element;
 using namespace principia::geometry::_sign;
 using namespace principia::quantities::_concepts;
@@ -126,6 +127,8 @@ class Permutation : public LinearMap<Permutation<FromFrame, ToFrame>,
   R3Element<Scalar> operator()(R3Element<Scalar> const& r3_element) const;
 
  private:
+  Quaternion MakeQuaternion() const;
+
   CoordinatePermutation coordinate_permutation_;
 
   template<typename From, typename Through, typename To>

@@ -85,7 +85,9 @@
     <ClCompile Include="symmetric_bilinear_form.ixx">
       <Filter>Header Files</Filter>
     </ClCompile>
-    <ClCompile Include="linear_map.primary.ixx" />
+    <ClCompile Include="linear_map.primary.ixx">
+      <Filter>Header Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="affine_map_body.hpp">

@@ -1,15 +1,15 @@
-export module principia.geometry.identity;
+export module principia.geometry.linear_map:identity;
 
 import "absl/log/check.h";
 import "base/macros.hpp";  // 🧙 For FORWARD_DECLARE.
 import "serialization/geometry.pb.h";
 
+import :linear_map;
+
 import principia.base.concepts;
 import principia.base.mappable;
 import principia.base.not_null;
 import principia.geometry.grassmann;
-import principia.geometry.linear_map;
-import principia.geometry.orthogonal_map;
 import principia.geometry.r3_element;
 import principia.geometry.sign;
 import principia.quantities.concepts;

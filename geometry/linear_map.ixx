@@ -1,4 +1,4 @@
-export module principia.geometry.linear_map;
+export module principia.geometry.linear_map:linear_map;
 
 import "serialization/geometry.pb.h";
 

@@ -5,8 +5,6 @@ namespace geometry {
 namespace _identity {
 namespace internal {
 
-using namespace principia::geometry::_orthogonal_map;
-
 template<typename FromFrame, typename ToFrame>
 Sign Identity<FromFrame, ToFrame>::Determinant() const {
   return Sign::Positive();
@@ -65,7 +63,7 @@ template<typename FromFrame, typename ToFrame>
 template<template<typename, typename, typename> typename ConformalMap>
 ConformalMap<double, FromFrame, ToFrame>
 Identity<FromFrame, ToFrame>::Forget() const {
-  return this->Forget<OrthogonalMap>().template Forget<ConformalMap>();
+  return ConformalMap<FromFrame, ToFrame>::Identity();
 }
 
 template<typename FromFrame, typename ToFrame>
