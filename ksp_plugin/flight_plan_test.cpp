@@ -28,7 +28,7 @@ import principia.physics.massive_body;
 import principia.physics.reference_frame;
 import principia.physics.rotating_body;
 import principia.quantities.named_quantities;
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 import principia.quantities.quantities;
 import principia.quantities.si;
 import principia.testing_utilities.approximate_quantity;

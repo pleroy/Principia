@@ -1,7 +1,6 @@
 import std;
 
 import "absl/log/check.h";
-import "base/status_utilities.hpp";  // 🧙 For CHECK_OK.
 import "benchmark/benchmark.h";
 
 import principia.geometry.frame;

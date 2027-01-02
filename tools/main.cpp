@@ -6,10 +6,10 @@ import "absl/log/initialize.h";
 import "absl/log/log.h";
 import "absl/log/log_sink_registry.h";
 
-import principia.base.file_log_sink;  // 🧙 For _file_log_sink.
-import principia.tools.generate_configuration;  // 🧙 For _generate_configuration.
-import principia.tools.generate_kopernicus;  // 🧙 for _generate_kopernicus.
-import principia.tools.generate_profiles;  // 🧙 For _generate_profiles.
+import principia.base.file_log_sink;
+import principia.tools.generate_configuration;
+import principia.tools.generate_kopernicus;
+import principia.tools.generate_profiles;
 
 using namespace principia::base::_file_log_sink;
 using namespace principia::tools::_generate_configuration;

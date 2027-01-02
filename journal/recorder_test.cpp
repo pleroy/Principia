@@ -8,7 +8,7 @@ import "serialization/journal.pb.h";
 import principia.base.version;
 import principia.journal.method;
 import principia.journal.player;
-import principia.journal.profiles;  // 🧙 For generated profiles.
+import principia.journal.profiles;
 import principia.journal.recorder;
 import principia.ksp_plugin.plugin;
 

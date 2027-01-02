@@ -7,7 +7,7 @@ import "absl/status/status.h";
 import "serialization/integrators.pb.h";
 
 import principia.base.algebra;
-import principia.base.for_all_of;  // 🧙 For for_all_of.
+import principia.base.for_all_of;
 import principia.base.not_null;
 import principia.geometry.direct_sum;
 import principia.geometry.instant;

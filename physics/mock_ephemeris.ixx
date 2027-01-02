@@ -22,7 +22,7 @@ import principia.quantities.named_quantities;
 
 namespace principia {
 namespace physics {
-namespace _ephemeris {
+namespace _mock_ephemeris {
 namespace internal {
 
 using namespace principia::base::_not_null;
@@ -34,6 +34,7 @@ using namespace principia::integrators::_mock_integrators;
 using namespace principia::integrators::_ordinary_differential_equations;
 using namespace principia::physics::_continuous_trajectory;
 using namespace principia::physics::_discrete_trajectory;
+using namespace principia::physics::_ephemeris;
 using namespace principia::physics::_massive_body;
 using namespace principia::quantities::_named_quantities;
 
@@ -134,9 +135,6 @@ class MockEphemeris : public Ephemeris<Frame> {
 
 export using internal::MockEphemeris;
 
-}  // namespace _ephemeris
-
-export namespace _mock_ephemeris = _ephemeris;
-
+}  // namespace _mock_ephemeris
 }  // namespace physics
 }  // namespace principia

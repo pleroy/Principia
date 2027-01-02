@@ -5,7 +5,7 @@ import std;
 import "absl/flags/flag.h";
 
 import principia.nanobenchmarks.flags;
-import principia.nanobenchmarks.flag_parsing;  // 🧙 For FLAGS_quantiles.
+import principia.nanobenchmarks.flag_parsing;  // For FLAGS_quantiles.
 
 namespace principia {
 namespace nanobenchmarks {

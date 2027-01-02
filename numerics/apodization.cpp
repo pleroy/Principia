@@ -2,7 +2,7 @@ module principia.numerics.apodization;
 
 import principia.geometry.barycentre_calculator;
 import principia.quantities.named_quantities;
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 import principia.quantities.si;
 
 // The formulæ below differs from those in

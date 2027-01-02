@@ -17,7 +17,7 @@ import principia.physics.massive_body;
 import principia.physics.mock_continuous_trajectory;
 import principia.physics.mock_ephemeris;
 import principia.physics.rotating_body;
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 import principia.quantities.si;
 import principia.testing_utilities.almost_equals;
 import principia.testing_utilities.vanishes_before;

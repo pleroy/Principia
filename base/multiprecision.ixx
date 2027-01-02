@@ -4,7 +4,7 @@ import "boost/multiprecision/cpp_bin_float.hpp";
 import "boost/multiprecision/cpp_int.hpp";
 import "boost/multiprecision/number.hpp";
 
-import principia.base.algebra;  // 🧙 For specialization of dimension.
+import principia.base.algebra;  // For specializations of dimension.
 
 namespace principia {
 namespace base {

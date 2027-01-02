@@ -10,7 +10,7 @@ import principia.base.traits;
 import principia.benchmarks.metric;
 import principia.numerics.fma;
 import principia.numerics.sin_cos;
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 
 // .\Release\x64\benchmarks.exe --benchmark_repetitions=3 --benchmark_filter=BM_EvaluateElementaryFunction  // NOLINT(whitespace/line_length)
 

@@ -43,7 +43,7 @@ import principia.physics.rigid_reference_frame;
 import principia.physics.rotating_body;
 import principia.physics.rotating_pulsating_reference_frame;
 import principia.physics.solar_system;
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 import principia.quantities.quantities;
 import principia.quantities.si;
 import principia.testing_utilities.almost_equals;
@@ -486,10 +486,10 @@ TEST_F(PlanetariumTest, PlotMethod2_RealSolarSystem) {
 
   auto plotting_frame =
       ReferenceFrameDeserializer<NavigationFrame>::ReadFromMessage(
-      ParseFromBytes<serialization::ReferenceFrame>(
-          ReadFromBinaryFile(SOLUTION_DIR / "ksp_plugin" /
-                             "planetarium_plotting_frame.proto.bin")),
-      ephemeris.get());
+          ParseFromBytes<serialization::ReferenceFrame>(
+              ReadFromBinaryFile(SOLUTION_DIR / "ksp_plugin" /
+                                 "planetarium_plotting_frame.proto.bin")),
+          ephemeris.get());
 
   auto rigid_transformation =
       RigidTransformation<Navigation, Camera>::ReadFromMessage(

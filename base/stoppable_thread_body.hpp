@@ -1,4 +1,4 @@
-// Body of link:../base/stoppable_thread.ixx
+// Body of link:../base/stoppable_thread.hpp
 
 namespace principia {
 namespace base {

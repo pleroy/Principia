@@ -21,7 +21,7 @@ import principia.physics.continuous_trajectory;
 import principia.physics.degrees_of_freedom;
 import principia.quantities.astronomy;
 import principia.quantities.named_quantities;
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 import principia.quantities.quantities;
 import principia.quantities.si;
 import principia.testing_utilities.almost_equals;

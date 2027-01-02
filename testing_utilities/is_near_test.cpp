@@ -7,7 +7,7 @@ import "gtest/gtest.h";
 
 import principia.quantities.bipm;
 import principia.quantities.named_quantities;
-import principia.quantities.numbers;  // 🧙 For e.
+import principia.quantities.numbers;
 import principia.quantities.si;
 import principia.testing_utilities.approximate_quantity;
 import principia.testing_utilities.is_near;

@@ -12,7 +12,7 @@ import principia.numerics.elementary_functions;
 import principia.quantities.astronomy;
 import principia.quantities.constants;
 import principia.quantities.named_quantities;
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 import principia.quantities.quantities;
 import principia.quantities.si;
 import principia.quantities.uk;

@@ -35,7 +35,7 @@ import principia.physics.reference_frame;
 import principia.physics.reference_frame_deserialization;
 import principia.physics.rotating_pulsating_reference_frame;
 import principia.physics.solar_system;
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 import principia.quantities.parser;
 
 namespace principia {

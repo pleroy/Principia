@@ -6,7 +6,7 @@ import "ksp_plugin/interface.hpp";
 
 import principia.base.push_pull_callback;
 import principia.journal.method;
-import principia.journal.profiles;  // 🧙 For generated profiles.
+import principia.journal.profiles;
 import principia.ksp_plugin.frames;
 import principia.physics.apsides;
 import principia.physics.discrete_trajectory_view;

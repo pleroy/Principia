@@ -14,7 +14,7 @@ import principia.base.traits;
 import principia.geometry.instant;
 import principia.geometry.sign;
 import principia.integrators.integrators;
-import principia.integrators.methods;  // 🧙 For _methods.
+import principia.integrators.methods;
 import principia.integrators.ordinary_differential_equations;
 import principia.numerics.double_precision;
 import principia.numerics.elementary_functions;

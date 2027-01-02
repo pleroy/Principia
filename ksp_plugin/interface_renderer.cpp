@@ -6,7 +6,7 @@ import "absl/log/log.h";
 import "ksp_plugin/interface.hpp";
 
 import principia.journal.method;
-import principia.journal.profiles;  // 🧙 For generated profiles.
+import principia.journal.profiles;
 import principia.ksp_plugin.iterators;
 import principia.ksp_plugin.renderer;
 import principia.physics.apsides;

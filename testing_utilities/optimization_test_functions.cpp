@@ -4,7 +4,7 @@ import std;
 
 import principia.numerics.elementary_functions;
 import principia.numerics.fixed_arrays;
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 import principia.quantities.si;
 
 namespace principia {

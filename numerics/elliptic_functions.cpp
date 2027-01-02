@@ -8,7 +8,7 @@ import "absl/log/log.h";
 import principia.numerics.elementary_functions;
 import principia.numerics.elliptic_integrals;
 import principia.numerics.polynomial_in_monomial_basis;
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 import principia.quantities.si;
 
 namespace principia {

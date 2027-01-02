@@ -20,7 +20,7 @@ import principia.integrators.ordinary_differential_equations;
 import principia.integrators.чебышёв_picard_integrator;
 import principia.numerics.elementary_functions;
 import principia.quantities.concepts;
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 import principia.quantities.quantities;
 import principia.quantities.si;
 import principia.testing_utilities.almost_equals;

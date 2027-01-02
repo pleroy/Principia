@@ -11,7 +11,7 @@ import principia.geometry.grassmann;
 import principia.numerics.angle_reduction;
 import principia.numerics.elementary_functions;
 import principia.physics.discrete_trajectory_view;
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 import principia.quantities.si;
 
 namespace principia {

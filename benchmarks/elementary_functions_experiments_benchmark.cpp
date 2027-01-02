@@ -13,7 +13,7 @@ import principia.numerics.elementary_functions;
 import principia.numerics.fma;
 import principia.numerics.polynomial_evaluators;
 import principia.numerics.scale_b;
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 
 // .\Release\x64\benchmarks.exe --benchmark_repetitions=3 --benchmark_filter=BM_Experiment  // NOLINT(whitespace/line_length)
 

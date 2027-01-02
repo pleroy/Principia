@@ -9,7 +9,7 @@ import principia.geometry.space;
 import principia.geometry.space_transformations;
 import principia.geometry.sphere;
 import principia.numerics.elementary_functions;
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 import principia.quantities.quantities;
 import principia.quantities.si;
 

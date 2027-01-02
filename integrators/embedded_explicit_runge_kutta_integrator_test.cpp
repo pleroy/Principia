@@ -14,7 +14,7 @@ import principia.integrators.methods;
 import principia.integrators.ordinary_differential_equations;
 import principia.numerics.elementary_functions;
 import principia.quantities.named_quantities;
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 import principia.quantities.quantities;
 import principia.quantities.si;
 import principia.testing_utilities.almost_equals;

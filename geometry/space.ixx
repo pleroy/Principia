@@ -5,7 +5,7 @@ import std;
 import "serialization/geometry.pb.h";
 
 import principia.base.algebra;
-import principia.base.mappable;  // 🧙 For reopening the namespace.
+import principia.base.mappable;  // For reopening the namespace.
 import principia.base.not_null;
 import principia.base.tags;
 import principia.geometry.direct_sum;

@@ -10,7 +10,7 @@ import principia.geometry.orthogonal_map;
 import principia.geometry.permutation;
 import principia.geometry.r3_element;
 import principia.journal.method;
-import principia.journal.profiles;  // 🧙 For generated profiles.
+import principia.journal.profiles;
 import principia.ksp_plugin.flight_plan;
 import principia.ksp_plugin.flight_plan_optimization_driver;
 import principia.ksp_plugin.flight_plan_optimizer;

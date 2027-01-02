@@ -15,7 +15,7 @@ import principia.numerics.piecewise_poisson_series;
 import principia.numerics.poisson_series;
 import principia.numerics.root_finders;
 import principia.quantities.named_quantities;
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 import principia.quantities.si;
 import principia.testing_utilities.almost_equals;
 import principia.testing_utilities.approximate_quantity;

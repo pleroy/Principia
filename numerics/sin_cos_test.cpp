@@ -16,7 +16,7 @@ import principia.numerics.fma;
 import principia.numerics.m128d;
 import principia.numerics.next;
 import principia.numerics.sin_cos;
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 import principia.testing_utilities.almost_equals;
 
 // This test lives in `functions` to avoid pulling `boost` into `numerics`.

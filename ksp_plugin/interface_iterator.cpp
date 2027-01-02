@@ -10,7 +10,7 @@ import principia.geometry.rp2_point;
 import principia.graphics.colours;
 import principia.graphics.graph;
 import principia.journal.method;
-import principia.journal.profiles;  // 🧙 For generated profiles.
+import principia.journal.profiles;
 import principia.ksp_plugin.frames;
 import principia.ksp_plugin.identification;
 import principia.ksp_plugin.iterators;

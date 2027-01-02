@@ -3,7 +3,7 @@
 import "gmock/gmock.h";
 import "gtest/gtest.h";
 
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 import principia.testing_utilities.approximate_quantity;
 import principia.testing_utilities.is_near;
 import principia.testing_utilities.optimization_test_functions;

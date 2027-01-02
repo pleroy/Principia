@@ -33,7 +33,7 @@ import principia.physics.massless_body;
 import principia.physics.rotating_body;
 import principia.physics.solar_system;
 import principia.quantities.astronomy;
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 import principia.quantities.quantities;
 import principia.quantities.si;
 import principia.testing_utilities.approximate_quantity;

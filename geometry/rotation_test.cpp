@@ -15,7 +15,7 @@ import principia.geometry.rotation;
 import principia.geometry.space;
 import principia.geometry.symmetric_bilinear_form;
 import principia.numerics.elementary_functions;
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 import principia.quantities.quantities;
 import principia.quantities.si;
 import principia.testing_utilities.almost_equals;

@@ -39,7 +39,7 @@ import principia.geometry.r3x3_matrix;
 import principia.geometry.rotation;
 import principia.integrators.integrators;
 import principia.journal.method;
-import principia.journal.profiles;  // 🧙 For generated profiles.
+import principia.journal.profiles;
 import principia.journal.recorder;
 import principia.ksp_plugin.frames;
 import principia.ksp_plugin.identification;

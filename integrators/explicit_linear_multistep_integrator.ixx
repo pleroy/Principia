@@ -11,11 +11,11 @@ import principia.base.for_all_of;
 import principia.base.not_null;
 import principia.base.traits;
 import principia.geometry.serialization;
-import principia.integrators.explicit_runge_kutta_integrator;  // NOLINT
+import principia.integrators.explicit_runge_kutta_integrator;
 import principia.integrators.integrators;
 import principia.integrators.methods;
 import principia.integrators.ordinary_differential_equations;
-import principia.integrators.starter;  // 🧙 For _starter.
+import principia.integrators.starter;
 import principia.numerics.double_precision;
 import principia.numerics.fixed_arrays;
 

@@ -4,7 +4,7 @@ import "benchmark/benchmark.h";
 
 import principia.base.tags;
 import principia.numerics.elliptic_integrals;
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 import principia.quantities.quantities;
 import principia.quantities.si;
 

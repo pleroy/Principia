@@ -94,7 +94,7 @@ std::string CPUFeatures() {
       | std::ranges::to<std::string>();
 #else  // TODO(egg): Get rid of this once clang really has C++23.
   std::vector<std::string_view> set_flags;
-  for (auto* const flag : cpuid_flags) {
+  for (auto const* const flag : cpuid_flags) {
     if (flag->IsSet()) {
       set_flags.push_back(flag->name());
     }

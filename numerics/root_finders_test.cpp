@@ -16,7 +16,7 @@ import principia.numerics.polynomial_in_monomial_basis;
 import principia.numerics.root_finders;
 import principia.numerics.scale_b;
 import principia.quantities.named_quantities;
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 import principia.quantities.quantities;
 import principia.quantities.si;
 import principia.testing_utilities.almost_equals;

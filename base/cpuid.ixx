@@ -11,9 +11,6 @@ namespace _cpuid {
 namespace internal {
 export {
 
-#define PRINCIPIA_CPUID_FLAG(name, ...) \
-  constexpr CPUIDFeatureFlag name{#name, __VA_ARGS__};
-
 struct CPUIDResult {
   std::uint32_t eax;
   std::uint32_t ebx;
@@ -63,6 +60,9 @@ class CPUIDFeatureFlag {
 
 namespace cpuid_feature_flags {
 
+#define PRINCIPIA_CPUID_FLAG(name, ...) \
+  constexpr CPUIDFeatureFlag name{#name, __VA_ARGS__};
+
   // Table 3-11.
 PRINCIPIA_CPUID_FLAG(FPU, 0x01, EDX, 0);  // x87 Floating Point Unit on chip.
 
@@ -80,6 +80,8 @@ PRINCIPIA_CPUID_FLAG(AVX512F, 0x07, EBX, 16);   // AVX-512 Foundation.
 PRINCIPIA_CPUID_FLAG(AVX512DQ, 0x07, EBX, 17);  // DWORD and QWORD instructions.
 PRINCIPIA_CPUID_FLAG(AVX512VL, 0x07, EBX, 31);  // Vector Length Extensions.
 PRINCIPIA_CPUID_FLAG(AVX512_FP16, 0x07, ECX, 23);  // IEEE-754 binary16.
+
+#undef PRINCIPIA_CPUID_FLAG
 
 }  // namespace cpuid_feature_flags
 

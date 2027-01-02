@@ -9,7 +9,7 @@ import "gtest/gtest.h";
 
 import principia.base.multiprecision;
 import principia.functions.multiprecision;
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 import principia.testing_utilities.approximate_quantity;
 import principia.testing_utilities.is_near;
 

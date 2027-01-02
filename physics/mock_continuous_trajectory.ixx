@@ -11,11 +11,12 @@ import principia.physics.degrees_of_freedom;
 
 namespace principia {
 namespace physics {
-namespace _continuous_trajectory {
+namespace _mock_continuous_trajectory {
 namespace internal {
 
 using namespace principia::geometry::_instant;
 using namespace principia::geometry::_space;
+using namespace principia::physics::_continuous_trajectory;
 using namespace principia::physics::_degrees_of_freedom;
 
 export {
@@ -40,9 +41,6 @@ class MockContinuousTrajectory : public ContinuousTrajectory<Frame> {
 
 export using internal::MockContinuousTrajectory;
 
-}  // namespace _continuous_trajectory
-
-export namespace _mock_continuous_trajectory = _continuous_trajectory;
-
+}  // namespace _mock_continuous_trajectory
 }  // namespace physics
 }  // namespace principia

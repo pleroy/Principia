@@ -18,7 +18,7 @@ import principia.numerics.double_precision;
 import principia.numerics.elementary_functions;
 import principia.numerics.m128d;
 import principia.numerics.polynomial_evaluators;
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 
 // The algorithms in this file are documented in `Sin Cos.pdf`.  To the extent
 // possible, the code follows the notation of that document.

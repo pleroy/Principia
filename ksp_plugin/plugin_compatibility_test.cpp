@@ -33,7 +33,7 @@ import principia.physics.degrees_of_freedom;
 import principia.physics.discrete_trajectory;
 import principia.physics.discrete_trajectory_view;
 import principia.quantities.named_quantities;
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 import principia.quantities.si;
 import principia.testing_utilities.approximate_quantity;
 import principia.testing_utilities.is_near;

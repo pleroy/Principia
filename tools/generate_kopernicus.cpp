@@ -11,7 +11,7 @@ import principia.numerics.angle_reduction;
 import principia.physics.kepler_orbit;
 import principia.physics.solar_system;
 import principia.quantities.named_quantities;
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 import principia.quantities.parser;
 import principia.quantities.quantities;
 import principia.quantities.si;

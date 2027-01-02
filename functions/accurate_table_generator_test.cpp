@@ -18,7 +18,7 @@ import principia.functions.multiprecision;
 import principia.mathematica.logger;
 import principia.mathematica.mathematica;
 import principia.numerics.combinatorics;
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 import principia.testing_utilities.approximate_quantity;
 import principia.testing_utilities.is_near;
 import principia.testing_utilities.numerics_matchers;

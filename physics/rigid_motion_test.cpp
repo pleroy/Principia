@@ -16,7 +16,7 @@ import principia.geometry.space_transformations;
 import principia.physics.degrees_of_freedom;
 import principia.physics.rigid_motion;
 import principia.quantities.named_quantities;
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 import principia.quantities.quantities;
 import principia.quantities.si;
 import principia.testing_utilities.almost_equals;

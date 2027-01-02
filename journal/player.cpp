@@ -10,7 +10,7 @@ import principia.base.array;
 import principia.base.get_line;
 import principia.base.hexadecimal;
 import principia.base.version;
-import principia.journal.profiles;  // 🧙 For generated profiles.
+import principia.journal.profiles;
 
 #define PRINCIPIA_PLAYER_ALLOW_PLATFORM_MISMATCH 0
 #define PRINCIPIA_PLAYER_ALLOW_VERSION_MISMATCH 0

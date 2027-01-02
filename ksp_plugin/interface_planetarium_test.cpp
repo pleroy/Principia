@@ -15,7 +15,7 @@ import principia.ksp_plugin.mock_planetarium;
 import principia.ksp_plugin.mock_plugin;
 import principia.ksp_plugin.mock_renderer;
 import principia.ksp_plugin.planetarium;
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 
 namespace principia {
 namespace interface {

@@ -18,7 +18,7 @@ import principia.physics.ephemeris;
 import principia.physics.kepler_orbit;
 import principia.physics.massless_body;
 import principia.physics.solar_system;
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 import principia.quantities.quantities;
 import principia.quantities.si;
 import principia.testing_utilities.discrete_trajectory_factories;

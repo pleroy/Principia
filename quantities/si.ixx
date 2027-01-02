@@ -3,7 +3,7 @@ export module principia.quantities.si;
 import std;
 
 import principia.quantities.named_quantities;
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 import principia.quantities.quantities;
 
 namespace principia {

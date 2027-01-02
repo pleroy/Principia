@@ -13,7 +13,7 @@ import principia.physics.hierarchical_system;
 import principia.physics.kepler_orbit;
 import principia.physics.massive_body;
 import principia.quantities.named_quantities;
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 import principia.quantities.quantities;
 import principia.quantities.si;
 import principia.testing_utilities.almost_equals;

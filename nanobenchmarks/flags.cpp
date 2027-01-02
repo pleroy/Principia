@@ -2,7 +2,7 @@ module principia.nanobenchmarks.flags;
 
 import "absl/flags/flag.h";
 
-import principia.nanobenchmarks.flag_parsing;  // 🧙 For std::vector-valued flags.
+import principia.nanobenchmarks.flag_parsing;  // For std::vector-valued flags.
 
 ABSL_FLAG(std::size_t,
           loop_iterations,

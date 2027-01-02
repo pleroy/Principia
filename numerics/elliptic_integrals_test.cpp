@@ -8,7 +8,7 @@ import "gmock/gmock.h";
 import "gtest/gtest.h";
 
 import principia.numerics.elliptic_integrals;
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 import principia.quantities.quantities;
 import principia.quantities.si;
 import principia.testing_utilities.almost_equals;

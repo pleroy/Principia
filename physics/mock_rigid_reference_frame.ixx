@@ -16,7 +16,7 @@ import principia.quantities.named_quantities;
 
 namespace principia {
 namespace physics {
-namespace _rigid_reference_frame {
+namespace _mock_rigid_reference_frame {
 namespace internal {
 
 using namespace principia::base::_not_null;
@@ -82,9 +82,6 @@ class
 
 export using internal::MockRigidReferenceFrame;
 
-}  // namespace _rigid_reference_frame
-
-export namespace _mock_rigid_reference_frame = _rigid_reference_frame;
-
+}  // namespace _mock_rigid_reference_frame
 }  // namespace physics
 }  // namespace principia

@@ -7,7 +7,7 @@ import principia.astronomy.date_time;
 import principia.astronomy.epoch;
 import principia.astronomy.time_scales;
 import principia.geometry.instant;
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 import principia.quantities.quantities;
 import principia.quantities.si;
 import principia.testing_utilities.almost_equals;

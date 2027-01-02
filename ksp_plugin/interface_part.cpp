@@ -9,7 +9,7 @@ import principia.base.algebra;
 import principia.geometry.grassmann;
 import principia.geometry.r3x3_matrix;
 import principia.journal.method;
-import principia.journal.profiles;  // 🧙 For generated profiles.
+import principia.journal.profiles;
 import principia.ksp_plugin.identification;
 import principia.ksp_plugin.pile_up;
 import principia.physics.tensors;

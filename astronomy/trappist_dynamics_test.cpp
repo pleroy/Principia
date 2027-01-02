@@ -36,7 +36,7 @@ import principia.physics.kepler_orbit;
 import principia.physics.massive_body;
 import principia.physics.solar_system;
 import principia.quantities.astronomy;
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 import principia.quantities.quantities;
 import principia.quantities.si;
 

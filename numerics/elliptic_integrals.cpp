@@ -12,7 +12,7 @@ import principia.numerics.combinatorics;
 import principia.numerics.elementary_functions;
 import principia.numerics.polynomial_evaluators;
 import principia.numerics.polynomial_in_monomial_basis;
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 import principia.quantities.si;
 
 // The implementation in this file is derived from [Fuk18] (license: MIT). The

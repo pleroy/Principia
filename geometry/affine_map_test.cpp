@@ -13,7 +13,7 @@ import principia.geometry.orthogonal_map;
 import principia.geometry.permutation;
 import principia.geometry.rotation;
 import principia.geometry.space;
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 import principia.quantities.quantities;
 import principia.quantities.si;
 import principia.testing_utilities.almost_equals;

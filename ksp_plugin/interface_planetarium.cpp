@@ -12,7 +12,7 @@ import principia.geometry.perspective;
 import principia.geometry.rotation;
 import principia.geometry.space_transformations;
 import principia.journal.method;
-import principia.journal.profiles;  // 🧙 For generated profiles.
+import principia.journal.profiles;
 import principia.ksp_plugin.frames;
 import principia.ksp_plugin.planetarium;
 import principia.ksp_plugin.renderer;

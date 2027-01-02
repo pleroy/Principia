@@ -15,8 +15,8 @@ import principia.integrators.cohen_hubbard_oesterwinter;
 import principia.integrators.integrators;
 import principia.integrators.methods;
 import principia.integrators.ordinary_differential_equations;
-import principia.integrators.starter;  // 🧙 For _starter.
-import principia.integrators.symplectic_runge_kutta_nyström_integrator;  // NOLINT
+import principia.integrators.starter;
+import principia.integrators.symplectic_runge_kutta_nyström_integrator;
 import principia.numerics.double_precision;
 import principia.numerics.fixed_arrays;
 import principia.quantities.quantities;

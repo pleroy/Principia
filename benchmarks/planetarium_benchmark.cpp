@@ -36,7 +36,7 @@ import principia.physics.rotating_body;
 import principia.physics.rotating_pulsating_reference_frame;
 import principia.physics.solar_system;
 import principia.physics.trajectory_view;
-import principia.quantities.numbers;  // 🧙 For π.
+import principia.quantities.numbers;
 import principia.quantities.quantities;
 import principia.quantities.si;
 import principia.testing_utilities.solar_system_factory;

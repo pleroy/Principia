@@ -16,7 +16,7 @@ import principia.numerics.unbounded_arrays;
 import principia.quantities.bipm;
 import principia.quantities.cgs;
 import principia.quantities.named_quantities;
-import principia.quantities.numbers;  // 🧙 For e.
+import principia.quantities.numbers;
 import principia.quantities.quantities;
 import principia.quantities.si;
 import principia.quantities.uk;
